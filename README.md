@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [innoveit](https://github.com/innoveit) project's [react-native-ble-manager](https://github.com/innoveit/react-native-ble-manager). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original Apache-2.0 license is kept unchanged.
+
 # react-native-ble-manager
 
 ![GitHub Release](https://img.shields.io/github/v/release/innoveit/react-native-ble-manager?style=for-the-badge)
